@@ -1,6 +1,6 @@
 {
   "type": "module",
-  "name": "apisix-mcp",
+  "name": "@iflow-mcp/apisix-mcp",
   "version": "0.0.7",
   "main": "dist/index.js",
   "repository": {
